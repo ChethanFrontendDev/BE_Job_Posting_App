@@ -24,7 +24,7 @@ const jobDetailsSchema = new mongoose.Schema(
       enum: [
         "Full-time (On-site)",
         "Part-time (On-site)",
-        " Full-time (Remote)",
+        "Full-time (Remote)",
         "Part-time (Remote)",
       ],
       default: "Full-time (On-site)",
