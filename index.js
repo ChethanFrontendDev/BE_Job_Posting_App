@@ -123,9 +123,9 @@ async function deleteJobById(jobId) {
     throw error;
   }
 }
-app.delete("/job", async (req, res) => {
+app.delete("/job/delete/:id", async (req, res) => {
   try {
-    const { id } = req.body;
+    const { id } = req.params;
 
     if (!id) {
       return res.status(400).json({ error: "Job ID is Required." });
